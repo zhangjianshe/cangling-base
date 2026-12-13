@@ -66,4 +66,4 @@ jobs:
     
     - name: Output Docker Image Tag
       run: |
-        echo "docker_image_tag=${{ steps.docker_build.outputs.tags }}" >> $GITHUB_OUTPUT
+        echo "docker_image_tag=${{ steps.cangling_nginx.outputs.tags }}" >> $GITHUB_OUTPUT
