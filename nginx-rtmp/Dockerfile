@@ -53,6 +53,10 @@ RUN cd "nginx-${NGINX_VERSION}" && \
     --with-http_secure_link_module \
     --with-http_stub_status_module \
     --with-http_auth_request_module \
+    --with-stream \
+    --with-stream_ssl_module \
+    --with-stream_ssl_preread_module \
+    --with-stream_realip_module \
     && make -j"$(nproc)" && make install
 
 # 默认配置隐藏版本号指纹 (server_tokens off) 并放置 RTMP 状态样式表
